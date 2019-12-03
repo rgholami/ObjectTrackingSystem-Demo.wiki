@@ -11,13 +11,13 @@
 * Part-1: code that solves the problem
 * Part-2: prose discussion of the problem and your solution
 
-The solution process  implements the K-Mean algorithm for clustering of observated polar coordinates.
+The solution process  implements the K-Mean algorithm for clustering of observed polar coordinates.
 
 ### Assumptions made in the solution are:
 
 * A- Per-provided input data, I assumed three (3) clusters, k= 3, and called clusters: 0,1, and 2, respectively.
 * B- An initial centroid  values/theta of feature, are taken from the input data.
-* C- For computational iterations, we assumed two centroids, values are from input theta values, example: {0.0,  0.0,  0.0} and {70.9, 152.3, 280.9} corresponding to data in input input0.txt file.
+* C- For computational iterations, I assumed two centroids, values are from input theta values, example: {0.0,  0.0,  0.0} and {70.9, 152.3, 280.9} corresponding to data in input input0.txt file.
 * D- In the interest of time/simplicity, the input data are embedded in the Java application, rather than the application open/read data from text or csv file
 * E- The solution application is coded on Java language, Java 8 \ JRE 1.8.x libraries 
 
@@ -42,9 +42,9 @@ and corresponding values of theta in the input cluster.  We create/compute three
 
 ***
 
-7- The iterative process of the above (steps 1-6) continues until two successive new centriod values of thetas **converge ** to the same values or to an acceptable tolerance/accuracy. Then, the computational iteration has _reached acceptable / optimal values and the iterations stops._
+7- The iterative process of the above (steps 1-6) continues until two successive new centroid values of thetas **converge ** to the same values or to an acceptable tolerance/accuracy. Then, the computational iteration has _reached acceptable / optimal values and the iterations stops._
 
-8- The resulting **new centrold and corresponding clusters are final solution**.
+8- The resulting **new centroid and corresponding clusters are final solution**.
 
 ### Development Tools
 
@@ -52,7 +52,7 @@ The Java application is built on Eclipse IDE as Java Project with Java Run time 
 
 ### Algorithm-Model Training:
 
-The Algorithm have been tested/trained with three data sets, each set embedded in the application with respective initial centroid. The output value for final centrold are very close to provided answer. for input0.txt
+The algorithm have been tested/trained with three data sets, each set embedded in the application with respective initial centroid. The output value for final centroid are very close to provided answer. for input0.txt
 
 ## How to run instructions
 Three input data sets and respective initial chosen centroids are coded  as input and only one data set at the time is used. The other two dataset and their initial centroid values are commented out. The output for respected centroid values/theta are commended out at the end of the application code.
@@ -77,7 +77,7 @@ summary of Test results for centroids and corresponding values provided outout a
 
 ### Prediction for new centroid
 
- for input dataset file : input3.txt  : **New Centroid is (11.47 132.68 354.33)**
+ for input data set file : input3.txt  : **New Centroid is (11.47 132.68 354.33)**
 
 The output results are final new centroid theta values, which are very close to the provided output values in the provided output  files(output0.txt, output1.txt, and output2.txt). The calculated final centroid theta values are much closer to provided output, much lower than 20 degrees acceptance criteria.
 

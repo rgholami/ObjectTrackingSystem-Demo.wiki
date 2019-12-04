@@ -11,7 +11,7 @@
 * Part-1: code that solves the problem
 * Part-2: prose discussion of the problem and your solution
 
-The solution process  implements the K-Mean algorithm for clustering of observed polar coordinates. The K-mean algorithm offers the following advantages:
+The solution process implements the K-Mean algorithm for clustering of observed polar coordinates. The K-mean algorithm belongs to class of Unsupervised Learning and offers the following advantages:
 
 * Easy to implement
 * Relatively fast and efficient

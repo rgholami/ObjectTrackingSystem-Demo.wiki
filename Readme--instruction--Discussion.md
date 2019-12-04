@@ -11,11 +11,16 @@
 * Part-1: code that solves the problem
 * Part-2: prose discussion of the problem and your solution
 
-The solution process  implements the K-Mean algorithm for clustering of observed polar coordinates.
+The solution process  implements the K-Mean algorithm for clustering of observed polar coordinates. The K-mean algorithm offers the following advantages:
+
+* Easy to implement
+* Relatively fast and efficient
+
+The K-Mean algorithm only has one parameter to tune and potentially can easily discover the direct impact of adjusting the value of parameter K (e.g. K=1, 2, 3, ..., the size of data set), discussed in the section **Optimal Number of Cluster K**.
 
 ### Assumptions made in the solution are:
 
-* A- Per-provided input data, I assumed three (3) clusters, **K= 3**, and called clusters: 0,1, and 2, respectively. refer to the **Sensitivity Test** section for recommended solution to find an optimal K.
+* A- Per-provided input data, I assumed three (3) clusters, **K= 3**, and called clusters: 0,1, and 2, respectively. Refer to the **Sensitivity Test** section for recommended optimal solution to find an optimal K.
 * B- An initial centroid  values/theta of feature, are taken from the input data.
 * C- For computational iterations, I assumed two centroids, values are from input theta values, example: {0.0,  0.0,  0.0} and {70.9, 152.3, 280.9} corresponding to data in input input0.txt file.
 * D- In the interest of time/simplicity, the input data are embedded in the Java application, rather than the application open/read data from text or csv file
@@ -42,7 +47,7 @@ and corresponding values of theta in the input cluster.  We create/compute three
 
 ***
 
-7- The iterative process of the above (steps 1-6) continues until two successive new centroid values of thetas **converge ** to the same values or to an acceptable tolerance/accuracy. Then, the computational iteration has _reached acceptable / optimal values and the iterations stops._
+7- The iterative process of the above (steps 1-6) continues until two successive new centroid values of thetas **converge** to the same values or to an acceptable tolerance/accuracy. Then, the computational iteration has _reached acceptable / optimal values and the iterations stops._
 
 8- The resulting **new centroid and corresponding clusters are final solution**.
 
@@ -83,7 +88,7 @@ The output results are final new centroid theta values, which are very close to 
 
 ### Sensitivity Test:
 
-**Optimal Number of cluster K-** 
+**Optimal Number of Cluster K-** 
 
 For this solution, assumed the number of clusters of **K=3** based on **visualization** of graphical points shown on the problem statement. The visual observation refers to _Red points are features, green circles are clusters_. Further analysis is recommended to find an optimal number of clusters, K, based on plotting an "Elbow" curve (K-Mean score vs K) and based on lower e decide on an optimal value of K for the given data sets. Alternatively, use a better metric such as the _Silhouette Coefficient_ to estimate the optimal number of clusters. 
 

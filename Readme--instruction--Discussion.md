@@ -15,7 +15,7 @@ The solution process  implements the K-Mean algorithm for clustering of observed
 
 ### Assumptions made in the solution are:
 
-* A- Per-provided input data, I assumed three (3) clusters, k= 3, and called clusters: 0,1, and 2, respectively.
+* A- Per-provided input data, I assumed three (3) clusters, **K= 3**, and called clusters: 0,1, and 2, respectively. refer to the **Sensitivity Test** section for recommended solution to find an optimal K.
 * B- An initial centroid  values/theta of feature, are taken from the input data.
 * C- For computational iterations, I assumed two centroids, values are from input theta values, example: {0.0,  0.0,  0.0} and {70.9, 152.3, 280.9} corresponding to data in input input0.txt file.
 * D- In the interest of time/simplicity, the input data are embedded in the Java application, rather than the application open/read data from text or csv file
@@ -82,6 +82,10 @@ summary of Test results for centroids and corresponding values provided outout a
 The output results are final new centroid theta values, which are very close to the provided output values in the provided output  files(output0.txt, output1.txt, and output2.txt). The calculated final centroid theta values are much closer to provided output, much lower than 20 degrees acceptance criteria.
 
 ### Sensitivity Test:
+
+**Optimal Number of cluster K-** 
+
+For this solution, assumed the number of clusters of **K=3** based on **visualization** of graphical points shown on the problem statement. The visual observation refers to _Red points are features, green circles are clusters_. Further analysis is recommended to find an optimal number of clusters, K, based on plotting an "Elbow" curve (K-Mean score vs K) and based on lower e decide on an optimal value of K for the given data sets. Alternatively, use a better metric such as the _Silhouette Coefficient_ to estimate the optimal number of clusters. 
 
  For dataset file input4.txt, sensitivity data analysis, based on input data observation, I
  run two data sets to fix outlier single input 23.7 and  New Centroid is (23.7 157.61, 287.17).

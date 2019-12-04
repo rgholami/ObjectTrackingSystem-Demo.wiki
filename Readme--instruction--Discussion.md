@@ -92,6 +92,12 @@ The output results are final new centroid theta values, which are very close to 
 
 For this solution, assumed the number of clusters of **K=3** based on **visualization** of graphical points shown on the problem statement. The visual observation refers to _Red points are features, green circles are clusters_. Further analysis is recommended to find an optimal number of clusters, K, based on plotting an "Elbow" curve (K-Mean score vs K) and based on lower e decide on an optimal value of K for the given data sets. Alternatively, use a better metric such as the _Silhouette Coefficient_ to estimate the optimal number of clusters. 
 
+**Discussion of Data Consistency**
+
+A possible of drawback of the K-Mean algorithm is the decision of K value can affect the results. This effect explains the _difference_ between _calculated solution for centroid_ and _provided values_ for the _three sets of centroids_, naming for input files input0.txt, input1.txt, input2.txt, respectively. However the differences in thetas are reasonably accurate.
+
+Another possible drawback is the assumed location/thetas of the initial centroids  random fashion. The  random values selected from the data set values(thetas) result values that may not be comparable to provided values and this difference shows lack of consistency.
+
  For dataset file input4.txt, sensitivity data analysis, based on input data observation, I
  run two data sets to fix outlier single input 23.7 and  New Centroid is (23.7 157.61, 287.17).
 # 
